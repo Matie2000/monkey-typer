@@ -25,7 +25,7 @@ jobs:
         run: |
           cd build
           xvfb-run -a ./MonkeyTyper --self-test 900 screenshot.png
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: self-test-screenshot
           path: build/screenshot.png

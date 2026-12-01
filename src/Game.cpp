@@ -68,8 +68,8 @@ void Game::runSelfTest(int frames, const std::string& screenshotPath) {
         processEvents();
         update(1.f / 60.f);
 
-        // Every sixth frame type the next letter of the word that is closest to escaping.
-        if (frame % 6 == 0 && session && !session->words().empty()) {
+        // A few times per second type the next letter of the word that is closest to escaping.
+        if (frame % 14 == 0 && session && !session->words().empty()) {
             const std::vector<ActiveWord>& words = session->words();
             const std::string& typed = session->typed();
             const ActiveWord* target = nullptr;
