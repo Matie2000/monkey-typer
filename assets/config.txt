@@ -1,0 +1,13 @@
+# Monkey Typer settings. Delete a line to get its default value back.
+
+# speed of the words in pixels per second (20-600)
+speed=100
+# size of the words in pixels (12-64)
+fontsize=28
+# seconds between two new words (0.3-10)
+interval=2
+# how many words may escape before the game ends (1-20)
+lives=5
+# files below are looked up inside the assets folder
+font=fonts/JetBrainsMono-Regular.ttf
+words=words.txt
